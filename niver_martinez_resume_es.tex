@@ -1,0 +1,135 @@
+\documentclass[11pt,a4paper]{article}
+
+% --- PAQUETES PRINCIPALES ---
+\usepackage[utf8]{inputenc}
+\usepackage[spanish]{babel}
+\usepackage[margin=1.3cm]{geometry}
+\usepackage{enumitem}
+\usepackage{hyperref}
+\usepackage{titlesec}
+\usepackage{xcolor}
+\usepackage{multicol}
+
+% --- COLORES PERSONALIZADOS ---
+\definecolor{primary}{RGB}{30, 58, 138}   % Azul marino profesional
+\definecolor{textdark}{RGB}{31, 41, 55}   % Gris oscuro lectura
+
+% --- CONFIGURACIÓN DE HIPERVÍNCULOS ---
+\hypersetup{
+    colorlinks=true,
+    linkcolor=primary,
+    filecolor=primary,      
+    urlcolor=primary,
+}
+
+% --- ESTILO DE PÁGINA Y LISTAS ---
+\pagestyle{empty}
+\color{textdark}
+\setlist[itemize]{leftmargin=1.4em, itemsep=2pt, topsep=3pt, parsep=0pt}
+
+% --- ESTILO DE SECCIONES ---
+\titleformat{\section}
+  {\Large\bfseries\color{primary}\scshape}
+  {}{0em}
+  {}
+  [\titlerule]
+\titlespacing*{\section}{0pt}{10pt}{5pt}
+
+\begin{document}
+
+% ==========================================
+% ENCABEZADO / DATOS DE CONTACTO
+% ==========================================
+\begin{center}
+    {\Huge \bfseries \color{primary} NIVER MARTÍNEZ} \\[4pt]
+    {\large \bfseries Full Stack LLM Engineer $|$ AI \& Enterprise Solutions} \\[6pt]
+    \small
+    México $\cdot$ 
+    \href{mailto:nivermartinezmed@gmail.com}{nivermartinezmed@gmail.com} $\cdot$ 
+    \href{https://linkedin.com}{linkedin.com} $\cdot$ 
+    \href{https://github.com}{github.com} $\cdot$ 
+    \href{https://nivermtz.github.io/portfolio/}{nivermtz.github.io/portfolio/}
+\end{center}
+
+\vspace{-2pt}
+
+% ==========================================
+% PERFIL PROFESIONAL
+% ==========================================
+\section{Perfil Profesional}
+Ingeniero en Sistemas Computacionales con más de 4 años de experiencia en desarrollo de software. Especializado en el diseño e implementación de soluciones empresariales \textit{end-to-end} para el sector financiero, integrando Inteligencia Artificial (IA) y frameworks de última generación. Enfoque orientado a la resolución de problemas complejos, la innovación tecnológica y la colaboración en entornos ágiles.
+
+% ==========================================
+% EXPERIENCIA LABORAL
+% ==========================================
+\section{Experiencia Laboral}
+
+\noindent \textbf{Accenture México} \hfill \textit{Junio 2026 -- Presente} \\
+\textit{Full Stack LLM Development Analyst}
+\begin{itemize}
+    \item \textbf{Desarrollo de soluciones} de software integrales (\textit{end-to-end}) para el sector financiero mediante la integración de IA y LLMs.
+    \item \textbf{Implementación de integraciones} complejas y arquitecturas avanzadas para impulsar la innovación tecnológica empresarial.
+    \item \textbf{Resolución de incidentes críticos}, garantizando la estabilidad, alta disponibilidad y continuidad operativa de los sistemas.
+\end{itemize}
+
+\vspace{5pt}
+
+\noindent \textbf{Accenture México} \hfill \textit{Enero 2022 -- Junio 2026} \\
+\textit{Custom Software Engineering Associate}
+\begin{itemize}
+    \item \textbf{Diseño y construcción} de interfaces de usuario interactivas, dinámicas y de alto rendimiento utilizando Angular y Vue.
+    \item \textbf{Soporte especializado} y resolución de problemas técnicos complejos para usuarios y sistemas clave.
+\end{itemize}
+
+\vspace{5pt}
+
+\noindent \textbf{Niv Mtz} \hfill \textit{Agosto 2020 -- Enero 2022} \\
+\textit{Desarrollo Front End}
+\begin{itemize}
+    \item \textbf{Construcción de aplicaciones} web modernas, atractivas y optimizadas utilizando JavaScript y React.
+    \item \textbf{Colaboración en equipos ágiles}, enfocada en la entrega continua de valor y cumplimiento de requerimientos técnicos.
+\end{itemize}
+
+% ==========================================
+% EDUCACIÓN
+% ==========================================
+\section{Educación}
+
+\noindent \textbf{Maestría en Dirección e Ingeniería de Software} \hfill \textit{2026 -- 2027 (En curso)} \\
+Utel Universidad
+
+\vspace{3pt}
+
+\noindent \textbf{Licenciatura en Ingeniería en Sistemas Computacionales} \hfill \textit{2022 -- 2025 (Graduado)} \\
+Utel Universidad
+
+\vspace{3pt}
+
+\noindent \textbf{Ingeniería en Computación (Estudios parciales)} \hfill \textit{2017 -- 2021} \\
+Facultad de Ingeniería, UNAM
+
+% ==========================================
+% HABILIDADES TÉCNICAS Y CERTIFICACIONES
+% ==========================================
+\begin{multicols}{2}
+\section*{Habilidades Técnicas}
+\begin{itemize}
+    \item \textbf{IA \& Datos:} LLMs, Agentic AI, Curación de datos.
+    \item \textbf{Frontend:} Angular, Vue, React, JS, Figma.
+    \item \textbf{Backend:} Java Fullstack (Generation).
+    \item \textbf{Metodologías:} Requisitos, Scrum/Kanban.
+    \item \textbf{Idiomas:} Inglés (Intermedio / B2).
+\end{itemize}
+
+\columnbreak
+
+\section*{Certificaciones}
+\begin{itemize}
+    \item Reinvention with Agentic AI.
+    \item Curador de Datos.
+    \item Application Security Awareness.
+    \item Diseño interactivo con Figma.
+\end{itemize}
+\end{multicols}
+
+\end{document}
